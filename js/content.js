@@ -7,6 +7,7 @@ const CHANNEL = "https://www.youtube.com/@PratikPrasadOfficial";
 const GITHUB = "https://github.com/PratikPrasad1813";
 const ARTSTATION = "https://www.artstation.com/vura3dofficial";
 const FOLIO = "https://folio-management-studio.vercel.app";
+const CHRONICLE = "https://chronicle-of-bharat.vercel.app";
 
 window.PORTFOLIO = {
   name: "Pratik",                                    // the giant word in the hero
@@ -20,14 +21,15 @@ window.PORTFOLIO = {
     headline: ["Class 10 by day.", "builder by night."],
     body:
       "I'm Pratik, a class 10 student who builds software and 3D worlds between school and homework. " +
-      "I made Folio, a workspace for projects, tasks and ideas, and I light and render short films in " +
-      "Unreal Engine and Blender as Vura3D. Everything goes up in public, the ones that land and the ones that don't.",
+      "I made Folio, a workspace for projects, tasks and ideas, and Chronicle of Bharat, an interactive study of Indian history. " +
+      "I also light and render short films in Unreal Engine and Blender as Vura3D. " +
+      "Everything goes up in public, the ones that land and the ones that don't.",
     cta: "See what I've made",
   },
 
   work: {
     title: "Selected work.",
-    blurb: "One app and two films. Each card opens the thing itself.",
+    blurb: "Two apps and two films. Each card opens the thing itself.",
     // image: a 4:3 picture in assets/work/. Any shape works, it is cropped to 4:3.
     // youtube: "VIDEO_ID" does the link and the still for you - one line per film.
     // Neither one? Set cover to "dashboard", "terminal", "notes" or "reel" for a
@@ -36,6 +38,9 @@ window.PORTFOLIO = {
       { title: "Folio", kind: "Web app, Next.js 16", note: "live, open source", href: FOLIO,
         text: "A calm home for projects, tasks and ideas, with an AI that runs on your own key.",
         image: "assets/work/folio.jpg", accent: "#a89ae9" },
+      { title: "Chronicle of Bharat", kind: "Web app, HTML/CSS/JS", note: "live, interactive", href: CHRONICLE,
+        text: "A history of India in four currents — Ancient, Medieval, Colonial and Post-Independence — with a timeline, atlas and quiz.",
+        image: "assets/work/chronicle-of-bharat.jpg", accent: "#c45a28" },
       { title: "Nobody Waited", kind: "Unreal Engine 5.4 film", note: "short film", href: film("bTWD_XyEKlA"),
         text: "A grey afternoon, an empty porch, and someone walking up to it.",
         image: "assets/work/nobody-waited.jpg", accent: "#93a9c7" },
@@ -49,6 +54,13 @@ window.PORTFOLIO = {
     label: "How I got here",
     title: "The journey.",
     items: [
+      {
+        when: "2026 – Present",
+        title: "Chronicle of Bharat",
+        org: "Solo developer",
+        summary: "An interactive history of India across four chronicles — Ancient, Medieval, Colonial and Post-Independence — plus a Rajasthan deep study, 13 thematic modules, cross-era timeline, atlas, flashcards, revision notes and a timed quiz.",
+        stack: ["HTML", "CSS", "JavaScript", "Vercel"],
+      },
       {
         when: "2026 – Present",
         title: "Folio, built and shipped",
@@ -92,6 +104,7 @@ window.PORTFOLIO = {
       { label: "GitHub", href: GITHUB },
       { label: "ArtStation", href: ARTSTATION },
       { label: "Folio", href: FOLIO },
+      { label: "Chronicle of Bharat", href: CHRONICLE },
     ],
   },
 

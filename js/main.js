@@ -44,7 +44,7 @@
     // work
     $('.work .title').textContent = C.work.title;
     $('.work__blurb').textContent = C.work.blurb;
-    const rots = [-4, 2.6, -1.8, 3.2, -2.4, 3.6], dys = [46, 0, 84, 20, 70, 6], tapes = [-4, 3, -2, 5, -3, 2];
+    const rots = [-3.2, 2.6, 2.2, -2.4, -2.4, 3.6], dys = [36, 0, 40, 0, 32, 0], tapes = [-4, 3, 2.5, -3, -3, 2];
     const ext = h => /^https?:/.test(h || '') ? ' target="_blank" rel="noopener"' : '';
     // A project can just name a YouTube id: the link and the still come along for free.
     const ytStill = id => `https://i.ytimg.com/vi/${id}/maxresdefault.jpg`;
@@ -58,7 +58,7 @@
           ? `<img src="${esc(still)}" alt="" loading="lazy"${fallback}>`
           : coverArt(p.cover, p.accent || '#ffcf3f');
         return `
-      <a class="card" href="${esc(href)}"${ext(href)} style="--n:${i % 3};--rot:${rots[i % 6]}deg;--dy:${dys[i % 6]}px;--tape:${tapes[i % 6]}deg;--accent-c:${esc(p.accent || '#ffcf3f')}">
+      <a class="card" href="${esc(href)}"${ext(href)} style="--n:${i % 2};--rot:${rots[i % 6]}deg;--dy:${dys[i % 6]}px;--tape:${tapes[i % 6]}deg;--accent-c:${esc(p.accent || '#ffcf3f')}">
         <span class="card__inner">
           <span class="card__tape"></span>
           <span class="card__cover">${cover}</span>
